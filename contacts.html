@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты - Услуги Плюс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <nav class="top-nav">
+          <a class="logo" href="./index.html">Услуги Плюс</a>
+          <ul class="nav-links">
+            <li><a href="./index.html#services">Услуги</a></li>
+            <li><a href="./cart.html" data-cart-link>Корзина <span class="cart-badge" data-cart-count>0</span></a></li>
+            <li><a href="./contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="hero-content">
+          <h1>Контакты</h1>
+          <p>Свяжитесь с нами удобным способом, мы ответим в ближайшее время.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <!-- Блок с контактной информацией и формой для быстрого обратного запроса -->
+          <div class="cart-layout">
+            <div class="cart-card">
+              <h3>Наши контакты</h3>
+              <p><strong>Email:</strong> info@uslugi-plus.example</p>
+              <p><strong>Телефон:</strong> +7 (900) 123-45-67</p>
+              <p><strong>Адрес:</strong> г. Москва, ул. Примерная, д. 10</p>
+              <p><strong>Время работы:</strong> Пн-Пт, 09:00-18:00</p>
+            </div>
+
+            <form class="checkout-form">
+              <h3>Написать нам</h3>
+              <label class="form-label" for="name">Ваше имя</label>
+              <input id="name" class="form-input" type="text" placeholder="Введите имя" />
+
+              <label class="form-label" for="contact">Телефон или Email</label>
+              <input id="contact" class="form-input" type="text" placeholder="Введите контакт" />
+
+              <label class="form-label" for="message">Сообщение</label>
+              <textarea id="message" class="form-input" rows="5" placeholder="Кратко опишите запрос"></textarea>
+
+              <button class="primary-btn pay-btn" type="button">Отправить</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./common.js"></script>
+  </body>
+</html>

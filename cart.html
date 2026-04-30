@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корзина - Услуги Плюс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <nav class="top-nav">
+          <a class="logo" href="./index.html">Услуги Плюс</a>
+          <ul class="nav-links">
+            <li><a href="./index.html#services">Услуги</a></li>
+            <li><a href="./cart.html" data-cart-link>Корзина <span class="cart-badge" data-cart-count>0</span></a></li>
+            <li><a href="./contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="hero-content">
+          <h1>Корзина и оформление</h1>
+          <p>Проверьте услуги, заполните данные и переходите к оплате.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section cart-section">
+        <div class="container">
+          <div class="cart-layout">
+            <div class="cart-card">
+              <h3>Выбранные услуги</h3>
+              <ul id="cart-items" class="cart-items"></ul>
+              <p id="cart-empty" class="cart-empty">Корзина пока пустая.</p>
+              <p class="cart-total">Итого: <span id="cart-total-price">0 ₽</span></p>
+            </div>
+
+            <form id="checkout-form" class="checkout-form" novalidate>
+              <h3>Данные клиента</h3>
+              <label class="form-label" for="customer-name">Ваше имя</label>
+              <input id="customer-name" class="form-input" type="text" required />
+
+              <label class="form-label" for="customer-phone">Телефон</label>
+              <input
+                id="customer-phone"
+                class="form-input"
+                type="tel"
+                placeholder="+7 (___) ___-__-__"
+                required
+              />
+
+              <label class="form-label" for="contact-method">Способ связи</label>
+              <select id="contact-method" class="form-input" required>
+                <option value="">Выберите способ</option>
+                <option value="Телефон">Телефон</option>
+                <option value="Email">Email</option>
+              </select>
+
+              <label id="contact-value-label" class="form-label" for="contact-value">
+                Контакт для связи
+              </label>
+              <input
+                id="contact-value"
+                class="form-input"
+                type="text"
+                placeholder="Введите контакт"
+                required
+              />
+
+              <button class="primary-btn pay-btn" type="submit">Перейти к оплате</button>
+              <p id="checkout-message" class="checkout-message"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./cart.js"></script>
+    <script src="./common.js"></script>
+  </body>
+</html>

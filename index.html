@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Платформа по продаже услуг из разных сфер с фильтрацией и выбором нескольких категорий."
+    />
+    <title>Услуги Плюс - Одностраничный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <nav class="top-nav">
+          <a class="logo" href="#">Услуги Плюс</a>
+          <ul class="nav-links">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="./cart.html" data-cart-link>Корзина <span class="cart-badge" data-cart-count>0</span></a></li>
+            <li><a href="./contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="hero-content">
+          <h1>Продажа услуг из разных сфер в одном месте</h1>
+          <p>
+            Выбирайте одну или несколько сфер, быстро находите нужные услуги и
+            оставляйте заявку.
+          </p>
+          <a class="primary-btn" href="#services">Смотреть услуги</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Каталог услуг</h2>
+            <p>
+              Отмечайте несколько сфер сразу, чтобы увидеть объединенный список
+              подходящих услуг.
+            </p>
+          </div>
+
+          <div id="filters" class="filters" aria-label="Фильтр сфер"></div>
+          <p id="active-filter-label" class="active-filter-label">
+            Показаны все сферы.
+          </p>
+
+          <div id="service-grid" class="service-grid"></div>
+          <p id="no-results" class="no-results hidden">
+            По выбранным сферам услуги не найдены.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <div id="service-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close" type="button" aria-label="Закрыть окно">
+          ×
+        </button>
+        <img id="modal-image" class="modal-image" src="" alt="" />
+        <h3 id="modal-title"></h3>
+        <p id="modal-description" class="modal-description"></p>
+        <div class="service-meta">
+          <span id="modal-sphere" class="service-sphere"></span>
+          <span id="modal-price" class="service-price"></span>
+        </div>
+        <button id="modal-add-cart" class="secondary-btn" type="button">
+          Добавить в корзину
+        </button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2026 Услуги Плюс</p>
+        <a href="mailto:info@uslugi-plus.example">info@uslugi-plus.example</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./common.js"></script>
+  </body>
+</html>
